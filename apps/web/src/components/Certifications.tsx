@@ -34,10 +34,14 @@ const certifications: Cert[] = [
   },
   {
     code: "CLF-C02",
-    name: "AWS Cloud Practitioner",
+    name: "AWS Certified Cloud Practitioner",
     provider: "aws",
     level: "Foundational",
-    status: "planned",
+    status: "obtained",
+    badge:
+      "/certificate/aws-certified-cloud-practitioner/aws-certified-cloud-practitioner.png",
+    credentialUrl:
+      "/certificate/aws-certified-cloud-practitioner/aws-certified-cloud-practitioner.pdf",
   },
   {
     code: "DVA-C02",

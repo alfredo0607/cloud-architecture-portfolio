@@ -172,7 +172,7 @@ GitHub → GitHub Actions → S3 + CloudFront
 
 | Certificación                          | Estado  |
 | -------------------------------------- | ------- |
-| AWS Cloud Practitioner                 | 🎯 Meta |
+| AWS Certified Cloud Practitioner       | ✅ Obtenida |
 | AWS Solutions Architect – Associate    | 🎯 Meta |
 | AWS Solutions Architect – Professional | 🎯 Meta |
 | HashiCorp Terraform Associate          | 🎯 Meta |
