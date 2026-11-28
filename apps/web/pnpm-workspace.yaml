@@ -3,3 +3,6 @@ allowBuilds:
   sharp: false
   unrs-resolver: false
   workerd: false
+minimumReleaseAgeExclude:
+  - '@babel/generator@7.29.16'
+  - '@babel/traverse@7.29.16'
